@@ -1,0 +1,14 @@
+E:\Project\rock-paper-scissors_in_C#\TestRPS\bin\Debug\net9.0\TestRPS.exe
+E:\Project\rock-paper-scissors_in_C#\TestRPS\bin\Debug\net9.0\TestRPS.deps.json
+E:\Project\rock-paper-scissors_in_C#\TestRPS\bin\Debug\net9.0\TestRPS.runtimeconfig.json
+E:\Project\rock-paper-scissors_in_C#\TestRPS\bin\Debug\net9.0\TestRPS.dll
+E:\Project\rock-paper-scissors_in_C#\TestRPS\bin\Debug\net9.0\TestRPS.pdb
+E:\Project\rock-paper-scissors_in_C#\TestRPS\obj\Debug\net9.0\TestRPS.GeneratedMSBuildEditorConfig.editorconfig
+E:\Project\rock-paper-scissors_in_C#\TestRPS\obj\Debug\net9.0\TestRPS.AssemblyInfoInputs.cache
+E:\Project\rock-paper-scissors_in_C#\TestRPS\obj\Debug\net9.0\TestRPS.AssemblyInfo.cs
+E:\Project\rock-paper-scissors_in_C#\TestRPS\obj\Debug\net9.0\TestRPS.csproj.CoreCompileInputs.cache
+E:\Project\rock-paper-scissors_in_C#\TestRPS\obj\Debug\net9.0\TestRPS.dll
+E:\Project\rock-paper-scissors_in_C#\TestRPS\obj\Debug\net9.0\refint\TestRPS.dll
+E:\Project\rock-paper-scissors_in_C#\TestRPS\obj\Debug\net9.0\TestRPS.pdb
+E:\Project\rock-paper-scissors_in_C#\TestRPS\obj\Debug\net9.0\TestRPS.genruntimeconfig.cache
+E:\Project\rock-paper-scissors_in_C#\TestRPS\obj\Debug\net9.0\ref\TestRPS.dll
